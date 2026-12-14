@@ -20,10 +20,10 @@ $\color{#0D962B}{\texttt{"I was good}}$ $\color{#3FEE65}{\texttt{enough back the
 <td width="55%" valign="top" align="center">
 
  <p align="center">
-<img width="30%" alt="1000068301" src="https://github.com/user-attachments/assets/c155dabc-27b0-4b80-8b45-a07a4e333a03" />
+<img width="45%" alt="1000068301" src="https://github.com/user-attachments/assets/c155dabc-27b0-4b80-8b45-a07a4e333a03" />
 &nbsp; <img width="50" alt="RFjXbOG" src="https://github.com/user-attachments/assets/69ec70de-ad82-4b38-8b5a-876648e04f76" />
  </p>
 
-  <td></td>
-<tr></tr></tr>
+<td></td>
+ <tr></tr></tr>
 <table></table></table>
