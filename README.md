@@ -1,6 +1,6 @@
 im sofuckign sorry bobette doesnt fit in my pc svreen
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img width="20" height="20" alt="ghwat" src="https://github.com/user-attachments/assets/942bb854-0ca2-4a37-8d2d-16be1f6e61f4" /> [main](https://github.com/AstralPink) . [sign ata](https://wellrested.atabook.org/)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img width="20" height="20" alt="ghwat" src="https://github.com/user-attachments/assets/942bb854-0ca2-4a37-8d2d-16be1f6e61f4" /> [main](https://github.com/AstralPink) . [sign ata here](https://wellrested.atabook.org/)
 
 <p align="left">
 $\color{#0D962B}{\texttt{"I was good}}$ $\color{#3FEE65}{\texttt{enough back then.}}$ <br>
