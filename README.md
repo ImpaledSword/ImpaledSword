@@ -10,13 +10,13 @@ $\color{#0D962B}{\texttt{"I was good}}$ $\color{#3FEE65}{\texttt{enough back the
 
 <div align="left">
   
-<img align="left" width="45%" alt="740829607-d3dc7ce2-bc08-45f7-9699-e40c694b8fc2" src="https://github.com/user-attachments/assets/a8b90f51-f442-427d-97d0-c61d24de7836" width="100%" />
+<img align="left" width="45%" alt="1000068302" src="https://github.com/user-attachments/assets/e1bc179b-4748-4a73-9f1c-6036c066641b" width="100%" />
 
 <p align="right"><img alt="Static Badge" src="https://img.shields.io/badge/HM001-dw?style=flat&label=Bobette&labelColor=D42124&color=4ee114">
 </p>
 
  <p align="right">
-<img width="32%" alt="1000068301" src="https://github.com/user-attachments/assets/c155dabc-27b0-4b80-8b45-a07a4e333a03" />
+<img width="32%" alt="1000068301" src="https://github.com/user-attachments/assets/bda09879-f7d0-409e-98a2-fef9967dbcc1" />
  </p>
 
  <p align="right">
